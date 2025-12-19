@@ -1,0 +1,7 @@
+{
+  "name": "Gerador de Cenário",
+  "description": "Uma plataforma sofisticada de Market Bolsa que gera colagens de estilo personalizadas para peças de tricô.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cenário Criativo - Gerador de Cenário</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8f9f6;
+      }
+      h1, h2, h3 {
+        font-family: 'Playfair Display', serif;
+      }
+      .knitted-pattern {
+        background-color: #f1f3ed;
+        background-image: radial-gradient(#d1d8c5 0.5px, transparent 0.5px), radial-gradient(#d1d8c5 0.5px, #f1f3ed 0.5px);
+        background-size: 20px 20px;
+        background-position: 0 0, 10px 10px;
+      }
+      .olive-accent {
+        color: #4b533f;
+      }
+      .bg-olive {
+        background-color: #4b533f;
+      }
+      .border-olive {
+        border-color: #4b533f;
+      }
+      
+      /* iPhone Mockup Styles */
+      .iphone-frame {
+        position: relative;
+        width: 320px;
+        height: 650px;
+        margin: auto;
+        border: 12px solid #1a1a1a;
+        border-radius: 3rem;
+        background: #000;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        overflow: hidden;
+      }
+      .iphone-notch {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 120px;
+        height: 30px;
+        background: #1a1a1a;
+        border-bottom-left-radius: 1rem;
+        border-bottom-right-radius: 1rem;
+        z-index: 10;
+      }
+      .iphone-screen {
+        width: 100%;
+        height: 100%;
+        background: #fff;
+        overflow-y: auto;
+      }
+      
+      @media (max-width: 640px) {
+        .iphone-frame {
+          width: 100%;
+          height: auto;
+          border: none;
+          border-radius: 0;
+          box-shadow: none;
+        }
+        .iphone-notch { display: none; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "heic2any": "https://esm.sh/heic2any@0.0.4"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
